@@ -1,0 +1,11 @@
+@function vw($width, $base-width: 1440) {
+  @return calc($width / $base-width * 100vw);
+}
+
+@function percent($width, $base-width: 1440) {
+  @return calc($width / $base-width * 100%);
+}
+
+@function rem($pixel-size) {
+  @return calc($pixel-size / 16 * 1rem);
+}
