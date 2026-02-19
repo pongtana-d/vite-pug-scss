@@ -1,9 +1,10 @@
 @use "foundation/reset";
+
+@layer reset, root, tokens, base, libs, layouts, components, pages;
+
 @import "foundation/root.scss" layer(root);
 @import "foundation/base.scss" layer(base);
 
 @import "layouts/+.css" layer(layouts);
 @import "components/+.css" layer(components);
 @import "pages/+.css" layer(pages);
-
-@layer reset, tokens, base, libs, layouts, components, pages;
